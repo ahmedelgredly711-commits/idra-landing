@@ -17,6 +17,7 @@ When you send a message to our WhatsApp number, we may process:
 ## How we use it
 
 - To reply to your enquiry
+- To understand your messages with an automated AI model and record the details of your enquiry
 - To arrange and follow up on property viewings
 - To pass your enquiry to the sales team of the real estate company you contacted
 - To operate, secure and troubleshoot the service
@@ -27,10 +28,14 @@ We do not sell your personal data.
 
 - Meta (WhatsApp Business Platform), to deliver messages
 - Hosting and network providers that run the service
-- AI model providers, which may be used to generate replies
+- DeepSeek, an AI model provider, to read your messages and pick out the details of your enquiry (see below)
 - The real estate developer or broker you are enquiring with
 
 Some of these providers may process data outside your country.
+
+## AI processing
+
+We send DeepSeek the text of your message, the last question we asked you and the enquiry details already collected. We do not attach your phone number or WhatsApp profile name, but anything you type in a message is included. DeepSeek processes this data in the People's Republic of China and handles it under [its own privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html). Please do not send ID numbers, bank details or other sensitive information.
 
 ## How long we keep it
 
